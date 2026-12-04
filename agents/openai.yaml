@@ -1,0 +1,4 @@
+interface:
+  display_name: "University Revision Assistant"
+  short_description: "为大学生安排多科期末复习，核查课件、记录进度并生成章节与全课手册"
+  default_prompt: "用 $university-revision-assistant 帮我建立本学期的复习项目。"
